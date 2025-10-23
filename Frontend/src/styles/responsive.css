@@ -1,0 +1,75 @@
+/* Mobile First Approach */
+
+/* Tablets */
+@media (min-width: 768px) {
+  .container {
+    padding: 0 var(--space-lg);
+  }
+  
+  .section-title {
+    font-size: var(--text-5xl);
+  }
+  
+  .grid-2-md {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .grid-3-md {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .container {
+    padding: 0 var(--space-xl);
+  }
+  
+  .grid-2-lg {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .grid-3-lg {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .grid-4-lg {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Large Desktop */
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1200px;
+  }
+}
+
+/* Mobile específico */
+@media (max-width: 767px) {
+  .section {
+    padding: var(--space-2xl) 0;
+  }
+  
+  .section-title {
+    font-size: var(--text-3xl);
+  }
+  
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .modal-content {
+    margin: var(--space-md);
+  }
+}
+
+/* Orientación landscape en móviles */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero {
+    min-height: 100vh;
+    height: auto;
+    padding: var(--space-2xl) 0;
+  }
+}

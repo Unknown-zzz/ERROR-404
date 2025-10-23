@@ -1,0 +1,104 @@
+.sellers-section {
+  background: var(--light-gray);
+}
+
+.seller-card {
+  padding: var(--space-2xl);
+}
+
+.seller-header {
+  display: flex;
+  gap: var(--space-lg);
+  align-items: flex-start;
+  margin-bottom: var(--space-lg);
+}
+
+.seller-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--primary);
+  flex-shrink: 0;
+}
+
+.seller-info {
+  flex: 1;
+}
+
+.seller-name {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: var(--space-xs);
+}
+
+.seller-role {
+  color: var(--primary);
+  font-weight: 600;
+  margin-bottom: var(--space-md);
+}
+
+.seller-specialties {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.specialty-tag {
+  background: var(--primary-light);
+  color: var(--primary-dark);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.seller-bio {
+  color: var(--gray);
+  line-height: 1.6;
+  margin-bottom: var(--space-xl);
+}
+
+.seller-contact {
+  border-top: 1px solid var(--light-gray);
+  padding-top: var(--space-lg);
+}
+
+.contact-info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  color: var(--gray);
+  margin-bottom: var(--space-lg);
+  font-weight: 500;
+}
+
+.contact-info i {
+  color: var(--primary);
+}
+
+.contact-actions {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.contact-actions .btn {
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .seller-header {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-md);
+  }
+  
+  .seller-image {
+    align-self: center;
+  }
+  
+  .contact-actions {
+    flex-direction: column;
+  }
+}

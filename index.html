@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TerraSale - Proyecto Error - 404 (IDE Mockup)</title>
+    <style>
+        /* Estilos generales del IDE (Visual Studio Code Dark Theme Simulation) */
+        body {
+            font-family: 'Consolas', 'Courier New', monospace;
+            background-color: #1e1e1e; /* Fondo oscuro del IDE */
+            color: #d4d4d4; /* Color de texto predeterminado */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            height: 100vh;
+            overflow: hidden;
+        }
+        .ide-container {
+            display: flex;
+            width: 100%;
+        }
+        /* Barra lateral (File Explorer Simulation) */
+        .sidebar {
+            width: 250px;
+            background-color: #252526; /* Color de la barra lateral */
+            padding: 10px 0;
+            border-right: 1px solid #3c3c3c;
+            overflow-y: auto;
+            flex-shrink: 0;
+        }
+        .sidebar-header {
+            color: #c8c8c8;
+            padding: 0 15px 10px;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .file-item {
+            padding: 5px 15px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            font-size: 13px;
+        }
+        .file-item:hover {
+            background-color: #333333;
+        }
+        .file-item.active {
+            background-color: #007acc;
+            color: white;
+            font-weight: bold;
+        }
+        /* Contenedor principal (Editor Area) */
+        .editor-container {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        /* Pestañas del editor */
+        .tabs {
+            background-color: #2d2d2d;
+            display: flex;
+            border-bottom: 1px solid #3c3c3c;
+            flex-shrink: 0;
+        }
+        .tab-item {
+            padding: 8px 20px 8px 15px;
+            background-color: #1e1e1e;
+            color: #cccccc;
+            font-size: 14px;
+            cursor: pointer;
+            border-right: 1px solid #1e1e1e;
+            position: relative;
+        }
+        .tab-item.active {
+            background-color: #1e1e1e;
+            color: white;
+            border-top: 2px solid #007acc;
+            margin-top: -2px;
+        }
+        /* Contenido del editor */
+        .editor-content {
+            padding: 20px;
+            overflow-y: auto;
+            flex-grow: 1;
+            line-height: 1.6;
+        }
+        h1, h2, h3, h4, h5 {
+            color: #569cd6; /* Color azul para títulos (como en VSC) */
+            border-bottom: 1px solid #3c3c3c;
+            padding-bottom: 5px;
+            margin-top: 20px;
+        }
+        .citation {
+            font-size: 0.8em;
+            color: #808080;
+        }
+        .code-block {
+            background-color: #1a1a1a;
+            border-left: 3px solid #007acc;
+            padding: 10px;
+            margin: 15px 0;
+            white-space: pre-wrap;
+            overflow-x: auto;
+            font-size: 0.9em;
+        }
+        .list-item {
+            margin-left: 20px;
+            list-style-type: '-> ';
+        }
+        .comment {
+            color: #6a9955; /* Color verde para comentarios/notas */
+        }
+        .warning {
+            color: #ffcc00;
+        }
+        .important {
+            color: #ce9178; /* Naranja/marrón para destacar */
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="ide-container">
+        <!-- 1. Barra Lateral (EXPLORADOR DE ARCHIVOS) -->
+        <div class="sidebar">
+            <div class="sidebar-header">PROYECTO: TerraSale</div>
+            <div class="file-item active">📄 Proyecto-TerraSale.md</div>
+            <div class="file-item">📁 Arquitectura/</div>
+            <div class="file-item list-item">stack.json</div>
+            <div class="file-item">📁 BaseDatos/</div>
+            <div class="file-item list-item">schema.sql</div>
+            <div class="file-item">📁 Funcionalidades/</div>
+            <div class="file-item list-item">admin-dashboard.js</div>
+            <div class="file-item list-item">asistente-ia.py</div>
+            <div class="file-item">📁 MOCKUPS/</div>
+            <div class="file-item list-item">img-inicio.jpg</div>
+            <div class="file-item list-item">img-ventas.jpg</div>
+        </div>
+
+        <!-- 2. Contenedor del Editor -->
+        <div class="editor-container">
+            <div class="tabs">
+                <div class="tab-item active">Proyecto-TerraSale.md</div>
+            </div>
+
+            <div class="editor-content">
+                <div class="code-block comment">
+                    // Proyecto: Plataforma TerraSale
+                    // Asignatura: Programación Web II
+                    // Docente: Jimmy Nataniel Requena Llorentty
+                    // Grupo: Error - 404
+                    // Integrantes: Uziel Avalos Padilla, Fernando Aguilera Zampieri, Fabio Andres Leaños Rioja, Jonathan Samuel Campos Mansilla, Cristian Eduardo Flores Ponce, Bernardo Flores Castro
+                    // Fuente: [1]
+                </div>
+
+                <h2>1. Introducción: TerraSale</h2>
+                <p>
+                    La plataforma TerraSale es una solución web integral diseñada para optimizar y **centralizar la gestión de ventas de propiedades inmobiliarias** [1]. Su objetivo principal es digitalizar los procesos comerciales del sector, mejorando la interacción con los clientes y la administración interna de las operaciones [2].
+                </p>
+
+                <h3>Componentes Principales</h3>
+                <ul class="list-item">
+                    <li>
+                        <span class="important">Interfaz Pública:</span> Destinada a la captación y atención de clientes potenciales [2]. Prioriza la usabilidad, accesibilidad y experiencia del usuario (UX) mediante elementos visuales intuitivos y un flujo de navegación eficiente [3]. Aquí los usuarios pueden explorar el catálogo, aplicar filtros, visualizar detalles y solicitar contacto [2].
+                    </li>
+                    <li>
+                        <span class="important">Panel de Administración Interna (Dashboard):</span> Orientado al equipo de gestión y ventas [3]. Permite controlar el inventario de propiedades, registrar y actualizar información, administrar usuarios y roles, y generar **reportes estratégicos para la toma de decisiones** [3]. Está diseñado para maximizar la productividad del personal, garantizando seguridad, trazabilidad y control [4].
+                    </li>
+                </ul>
+
+                <h2>2. Arquitectura Técnica y Stack Tecnológico</h2>
+
+                <p>
+                    TerraSale adopta una arquitectura basada en componentes que favorece la escalabilidad, el mantenimiento y la modularidad [4]. Se implementa la separación de capas y el uso de **servicios RESTful** para la comunicación cliente-servidor [4].
+                </p>
+
+                <h3>2.1. Stack Tecnológico (Frontend)</h3>
+                <p>Las tecnologías principales utilizadas para la construcción de la interfaz de usuario moderna son [5]:</p>
+                <div class="code-block">
+                    {
+                        "frontend_stack": [
+                            "React 18": "Biblioteca principal para la UI.",
+                            "React Router DOM": "Gestión de la navegación entre páginas.",
+                            "Axios": "Cliente HTTP para peticiones a APIs/Backend.",
+                            "React Scripts": "Herramientas de desarrollo y construcción."
+                        ]
+                    }
+                </div>
+                <div class="citation">Fuente: [5]</div>
+
+                <h3>2.2. Base de Datos (Backend)</h3>
+                <p>El sistema utiliza una base de datos <span class="important">MySql</span> para la persistencia de datos y toda la información operativa [5, 6].</p>
+                <div class="code-block comment">
+                    // Estructura de Tablas Clave (Optimización del negocio)
+                    // Fuente: [6-8]
+                </div>
+                <table style="width:100%; border-collapse: collapse;">
+                    <thead>
+                        <tr style="background-color: #333;">
+                            <th style="padding: 8px; border: 1px solid #3c3c3c; text-align: left;">Tabla</th>
+                            <th style="padding: 8px; border: 1px solid #3c3c3c; text-align: left;">Propósito</th>
+                            <th style="padding: 8px; border: 1px solid #3c3c3c; text-align: left;">Relaciones Clave</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td style="padding: 8px; border: 1px solid #3c3c3c;">properties</td><td style="padding: 8px; border: 1px solid #3c3c3c;">Catálogo de propiedades (campos: title, location, price, status)</td><td style="padding: 8px; border: 1px solid #3c3c3c;">Relacionada con `sellers`, `property_features`, `property_images` [6-8].</td></tr>
+                        <tr><td style="padding: 8px; border: 1px solid #3c3c3c;">sellers</td><td style="padding: 8px; border: 1px solid #3c3c3c;">Información de asesores/vendedores (campos: name, role, email, is_active)</td><td style="padding: 8px; border: 1px solid #3c3c3c;">Clave primaria para `properties` y `sales` [7].</td></tr>
+                        <tr><td style="padding: 8px; border: 1px solid #3c3c3c;">sales</td><td style="padding: 8px; border: 1px solid #3c3c3c;">Registro de transacciones completadas (campos: sale_amount, commission)</td><td style="padding: 8px; border: 1px solid #3c3c3c;">Vincula `properties` y `sellers` [7].</td></tr>
+                        <tr><td style="padding: 8px; border: 1px solid #3c3c3c;">contacts</td><td style="padding: 8px; border: 1px solid #3c3c3c;">Guarda los leads generados desde el sitio web</td><td style="padding: 8px; border: 1px solid #3c3c3c;">Puede asociarse a una `property` de interés [7, 8].</td></tr>
+                        <tr><td style="padding: 8px; border: 1px solid #3c3c3c;">slack_config</td><td style="padding: 8px; border: 1px solid #3c3c3c;">Configuración de integración con Slack (webhook_url, channel_name)</td><td style="padding: 8px; border: 1px solid #3c3c3c;">N/A [8].</td></tr>
+                    </tbody>
+                </table>
+                <div class="comment">
+                    // Nota: El esquema de la base de datos revela la existencia de una Imagen 9: estructura de la tabla de venta, Imagen 10: datos de ventas realizadas, e Imagen 11: tabla de vendedores [9].
+                </div>
+
+                <h2>3. Análisis Funcional (Características)</h2>
+
+                <h3>3.1. Interfaz Pública (Front-end)</h3>
+                <p>Es la cara visible diseñada para marketing y captación [10].</p>
+                <ul class="list-item">
+                    <li><span class="important">Propuesta de Valor:</span> "DESCUBRE TU SUEÑO, Encuentra Tu Propiedad Ideal" [11].</li>
+                    <li><span class="important">Métricas Clave Exhibidas:</span> Muestra públicamente 15 Ventas Realizadas, 8 Asesores Activos y $125K En Transacciones [11].</li>
+                    <li><span class="important">Catálogo y Filtros:</span> Muestra propiedades destacadas con capacidad de filtrar por tipo (Terrenos, Casas, Departamentos, Comercial) y estado (Disponible, Vendido, Reservado) [11].</li>
+                    <li><span class="important">Servicios:</span> Incluye Venta de Propiedades, Asesoría en Inversiones, Asesoría Legal, Tasaciones y Gestión de Alquileres [12].</li>
+                    <li><span class="important">Testimonios y Contacto:</span> Incluye citas de clientes para generar confianza y un formulario de contacto detallado (solicitando tipo de propiedad, presupuesto y requisitos) [12, 13].</li>
+                </ul>
+                <div class="comment">
+                    // Referencias visuales para el front-end: Imagen 1 (ventana principal), Imagen 7 (Formulario de contacto), Imagen 8 (propiedades disponibles) [14, 15].
+                </div>
+
+                <h3>3.2. Panel de Administración (Back-end)</h3>
+                <p>El centro de control interno para administradores y vendedores [13].</p>
+                <ul class="list-item">
+                    <li><span class="important">Navegación Lateral:</span> Incluye Dashboard, Vendedores, Propiedades, Ventas, Analíticas, Contactos y Configuracion Stack [13, 16, 17].</li>
+                    <li><span class="important">Vendedores:</span> Muestra lista de vendedores con información clave, rol y estado (activo/inactivo), y acciones de gestión [13].</li>
+                    <li><span class="important">Analíticas (Inteligencia de Negocio):</span> Sección crucial para obtener información consolidada sobre Ventas totales, Ingresos totales, Comisiones generadas y Tendencias mensuales. Permite generar reportes [16].</li>
+                    <li><span class="important">CRUD:</span> Se implementó la funcionalidad CRUD (Crear, Leer, Actualizar, Eliminar), demostrada con la gestión de vendedores (ejemplificado con la adición de un nuevo vendedor, reflejando el cambio en la página web y en la base de datos) [9, 18].</li>
+                </ul>
+                <div class="comment">
+                    // Referencias visuales para el Dashboard: Imagen 5 (Panel de control) e Imagen 6 (Ventas realizadas) [15].
+                </div>
+
+                <h2>4. Integración con Inteligencia Artificial (IA) y Slack</h2>
+
+                <h3>4.1. Integración con Slack</h3>
+                <p>El sistema incluye la tabla <span class="important">slack_config</span>, la cual contiene la URL del webhook y el nombre del canal de notificaciones [8, 10]. Esto indica que el sistema está diseñado para enviar **alertas automáticas** a un espacio de trabajo de Slack [10].</p>
+
+                <h3>4.2. Asistente de IA (Gemini API)</h3>
+                <p>Se implementaron dos tipos de APIs para el funcionamiento de un asistente de IA (Inteligencia Artificial) [18]:</p>
+                <ul class="list-item">
+                    <li>
+                        <span class="important">APIs del Sistema Inmobiliario (Datos Locales):</span> Endpoints locales (`http://localhost:3000/api`) que simulan el backend de TerraSale. Estos incluyen `/properties`, `/sellers`, `/Sales`, y `/contacts` [18, 19]. La función <span class="important">gatherRelevantData</span> utiliza estos datos en un patrón RAG rudimentario [19].
+                    </li>
+                    <li>
+                        <span class="important">API del Modelo de IA (Inteligencia):</span> Se utiliza la Google Gemini API con el modelo <span class="important">gemini-2.0-flash-exp</span> [19, 20].
+                    </li>
+                </ul>
+
+                <p>La función <span class="important">sendMessage</span> llama a esta API enviando un prompt detallado que incluye la <span class="important">Consulta del Usuario</span>, los <span class="important">DATOS DISPONIBLES</span> (en formato JSON obtenidos localmente), y un conjunto de <span class="important">INSTRUCCIONES</span> para que Gemini actúe como un experto inmobiliario, analice el JSON y genere una respuesta coherente y profesional [20].</p>
+                <div class="comment">
+                    // Referencias visuales de la IA: Imagen 21 (consulta al asistente IA) e Imagen 22 (respuesta del asistente IA) [20, 21].
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
